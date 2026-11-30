@@ -1,0 +1,10 @@
+{
+  "name": "BhashaDesk AI",
+  "description": "Multilingual vernacular customer support-to-ticket and resolution workbench for Indian Banking and Telecom.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
